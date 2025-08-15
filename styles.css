@@ -1,0 +1,206 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lemon&family=Fredoka:wght@400;600&display=swap');
+
+:root {
+    --cor-principal: #FFB347;
+    --cor-secundaria: #FF6961;
+    --cor-terciaria: #77DD77;
+    --fundo-fofo: #FFF7E6;
+
+    --alto-contraste-fundo: #000000;
+    --alto-contraste-texto: #ffffff;
+    --alto-contraste-link: #ffd700;
+}
+
+body {
+    font-size: 1rem;
+    font-family: 'Fredoka', sans-serif;
+    background-color: var(--fundo-fofo);
+    color: #333;
+}
+
+/* HEADER */
+header {
+    background-color: #fff;
+    padding: 1rem 0;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.nav-link {
+    color: var(--cor-secundaria);
+    font-weight: 600;
+    font-size: 1.2rem;
+}
+
+/* SEÇÕES */
+section {
+    padding-bottom: 5rem;
+}
+
+/* INÍCIO */
+.inicio-fundo {
+    background-image: url('img/cenario-infantil.jpg'); /* Substitua por imagem fofa (arco-íris, animais etc.) */
+    background-size: cover;
+    background-position: center;
+    border-radius: 30px;
+    width: 100%;
+    height: 600px;
+    padding: 40px;
+    position: relative;
+}
+
+.img-inicio {
+    position: absolute;
+    right: 0;
+    top: 18rem;
+    width: 35rem;
+    height: auto;
+}
+
+.esquerda-conteudo {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+}
+
+.botao-inicio {
+    background-color: var(--cor-principal);
+    color: white;
+    border-radius: 30px;
+    border: none;
+    width: 14em;
+    height: 3em;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+.display-4 {
+    text-shadow: 2px 2px var(--cor-secundaria);
+    color: var(--cor-terciaria);
+}
+
+/* SEÇÃO SOBRE */
+#tropicalia {
+    position: relative;
+    padding-top: 5rem;
+    margin-top: 3rem;
+    margin-bottom: 3rem;
+    background: url('img/ursinho.png') top right no-repeat,
+                url('img/arvore.png') bottom left no-repeat;
+    background-size: 160px 160px;
+}
+
+#tropicalia .container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1;
+}
+
+h2 {
+    font-family: 'Lemon', cursive;
+    font-size: 2.5em;
+    color: var(--cor-secundaria);
+    text-align: center;
+}
+
+/* GALERIA */
+#galeria {
+    background-color: #FFF0F5;
+}
+
+.fundo-galeria {
+    background: url('img/nuvem.png') bottom right no-repeat;
+    background-size: 180px 180px;
+}
+
+/* CONTATO */
+#contato {
+    background-image: url('img/fundo-colorido.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    padding: 4rem 0;
+}
+
+.formulario {
+    background-color: #ffffff;
+    padding: 2rem;
+    border-radius: 20px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+    font-weight: bold;
+}
+
+.formulario button {
+    background-color: var(--cor-terciaria);
+    border: none;
+    color: white;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+.form-control {
+    background-color: #FFF5E1;
+    border: 1px solid #ccc;
+}
+
+/* ACESSIBILIDADE */
+.menu-acessibilidade {
+    position: fixed;
+    top: 2rem;
+    right: 20px;
+    z-index: 1000;
+}
+
+.rotacao-botao {
+    transform: rotate(-90deg);
+    transform-origin: right center;
+}
+
+.opcoes-acessibilidade {
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+}
+
+.opcoes-acessibilidade button {
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.apresenta-lista {
+    display: none;
+}
+
+/* ALTO CONTRASTE */
+.alto-contraste {
+    background-color: var(--alto-contraste-fundo);
+    color: var(--alto-contraste-texto);
+}
+
+.alto-contraste header,
+.alto-contraste footer,
+.alto-contraste .formulario {
+    background-color: var(--alto-contraste-fundo);
+    color: var(--alto-contraste-texto);
+}
+
+.alto-contraste .nav-link {
+    color: var(--alto-contraste-link);
+}
+
+.alto-contraste .botao-inicio,
+.alto-contraste .formulario button,
+.alto-contraste .btn-primary {
+    background-color: var(--alto-contraste-link);
+    color: var(--alto-contraste-fundo)
+}
+
+.alto-contraste #tropicalia,
+.alto-contraste .fundo-galeria {
+    background: none;
+}
+
+.alto-contraste #galeria {
+    background-color: var(--alto-contraste-fundo);
+}
